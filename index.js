@@ -3,7 +3,7 @@ const cors = require('cors');
 require('dotenv').config();
 
 //import the database
-const pool=require('./database');
+
 
 const app = express();
 
