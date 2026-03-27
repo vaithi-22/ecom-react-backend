@@ -3,6 +3,7 @@ const cors = require('cors');
 require('dotenv').config();
 
 //import the database
+const pool= require('./database');
 
 
 const app = express();
@@ -17,7 +18,7 @@ app.get('/', (req, res) => {
 });
 
 // Start the server
-const PORT = process.env.PORT || 3000;
+const PORT = process.env.PORT || 3001;
 app.listen(PORT, () => {
   console.log(`Server is running on port ${PORT}`);
 });
